@@ -89,7 +89,7 @@
   .bottom-menu {
     justify-content: center;
     width: min(1080px, 94vw);
-    margin: clamp(2rem, 6vw, 3rem) 0 clamp(2.5rem, 7vw, 3.5rem);
+    margin: clamp(2rem, 6vw, 3rem) 0 clamp(4rem, 10vw, 6rem);
     padding-top: clamp(1.25rem, 3vw, 1.75rem);
     border-top: 2px solid rgba(102, 20, 0, .18);
   }
@@ -114,19 +114,9 @@
     border-radius: 8px;
   }
 
-  .tagline {
-    width: min(340px, 48vw);
-    margin: calc(min(50px, 3.8vw) * -1) 0 0;
-  }
-
-  .tagline img {
-    width: 100%;
-    display: block;
-  }
-
   .pitch {
     width: min(700px, 92vw);
-    margin: clamp(.9rem, 2.5vw, 1.4rem) 0 0;
+    margin: calc(min(30px, 2.3vw) * -1) 0 0;
     text-align: center;
     text-wrap: balance;
     font-family: "Libre Baskerville", Georgia, serif;
@@ -172,7 +162,8 @@
   }
 
   .labels a:hover .nav-highlight,
-  .labels a:focus-visible .nav-highlight {
+  .labels a:focus-visible .nav-highlight,
+  .labels a[aria-current="page"] .nav-highlight {
     opacity: 1;
   }
 
@@ -415,13 +406,12 @@
   <a href="/" aria-label="Emma Sedlak home"><img src="marquee.png" alt="Emma Sedlak"></a>
 </header>
 
-<p class="tagline"><img src="subheading.png" alt="Journalist in Cleveland, OH"><span class="visually-hidden">Journalist in Cleveland, OH</span></p>
 
-<p class="pitch">Local accountability reporter turning public records into data stories and tools.</p>
+<p class="pitch">Accountability reporter turning public records into data stories and tools.</p>
 
 <nav>
   <ul class="labels">
-    <li><a href="/" aria-label="Work"><img src="work.png" alt="Work"><img src="work%20highlight.svg" alt="" class="nav-highlight" aria-hidden="true"></a></li>
+    <li><a href="/" aria-label="Work" aria-current="page"><img src="work.png" alt="Work"><img src="work%20highlight.svg" alt="" class="nav-highlight" aria-hidden="true"></a></li>
     <li><a href="play.html" aria-label="Play"><img src="play.png" alt="Play"><img src="play%20highlight.svg" alt="" class="nav-highlight" aria-hidden="true"></a></li>
     <li><a href="bio.html" aria-label="Bio"><img src="bio.png" alt="Bio"><img src="bio%20highlight.svg" alt="" class="nav-highlight" aria-hidden="true"></a></li>
   </ul>
@@ -478,6 +468,26 @@
 <h2 class="section-label">More clips</h2>
 
 <ul class="stories">
+  <li>
+    <a class="story" href="https://signalcleveland.org/cleveland-is-swapping-1950s-era-public-trash-cans-for-new-ones-find-them-in-your-neighborhood/" target="_blank" rel="noopener">
+      <img class="story-thumb" src="https://i0.wp.com/signalcleveland.org/wp-content/uploads/2026/11/Cleveland-trash-collection-16-scaled.jpg?fit=900%2C600&amp;quality=85&amp;ssl=1" alt="" loading="lazy">
+      <span>
+        <p class="story-outlet">Signal Cleveland <span aria-hidden="true">&middot;</span> <time datetime="2026-11-30">Nov. 30, 2026</time></p>
+        <p class="story-title">Cleveland is swapping its 1950s-era public trash cans for new ones. Find them in your neighborhood</p>
+        <p class="story-desc">The city is replacing decades-old cans. I built an interactive map, which uses your current location to find the closest public trash can.</p>
+      </span>
+    </a>
+  </li>
+  <li>
+    <a class="story" href="https://signalcleveland.org/how-to-request-a-new-public-trash-can-in-cleveland/" target="_blank" rel="noopener">
+      <img class="story-thumb" src="https://i0.wp.com/signalcleveland.org/wp-content/uploads/2026/11/Cleveland-trash-collection-18-scaled.jpg?fit=900%2C600&amp;quality=85&amp;ssl=1" alt="" loading="lazy">
+      <span>
+        <p class="story-outlet">Signal Cleveland <span aria-hidden="true">&middot;</span> <time datetime="2026-11-30">Nov. 30, 2026</time></p>
+        <p class="story-title">How to request a new public trash can in Cleveland</p>
+        <p class="story-desc">Know a spot that could use a can? Here is how to put in the request, and how to report one that is overflowing.</p>
+      </span>
+    </a>
+  </li>
   <li>
     <a class="story" href="https://signalcleveland.org/cleveland-seniors-say-its-harder-to-put-food-on-the-table-as-prices-rise-and-the-safety-net-shrinks/" target="_blank" rel="noopener">
       <img class="story-thumb" src="https://i0.wp.com/signalcleveland.org/wp-content/uploads/2026/10/Untitled-design.png?fit=900%2C540&amp;quality=85&amp;ssl=1" alt="" loading="lazy">
